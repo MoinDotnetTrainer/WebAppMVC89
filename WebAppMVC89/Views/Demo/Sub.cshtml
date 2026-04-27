@@ -1,0 +1,31 @@
+﻿@{
+    ViewData["Title"] = "Sub";
+}
+
+<h1>Sub</h1>
+
+<form asp-action="Sub" method="post">
+<table>
+    <tr>
+        <th>Exter X:</th>
+        <td>
+            <input type="number" name="x" />
+        </td>
+    </tr>
+    <tr>
+        <th>Exter Y:</th>
+        <td>
+            <input type="number" name="y" />
+        </td>
+
+    </tr>
+    <tr>
+        <td>
+            <input type="submit" name="submit" value="get Res" />
+        </td>
+        <td>
+            @TempData["res"]</td>
+    </tr>
+
+</table>
+</form>

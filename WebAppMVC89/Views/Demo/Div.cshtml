@@ -1,0 +1,33 @@
+﻿@using WebAppMVC89.Models
+@model Myvalues
+@{
+    ViewData["Title"] = "Div";
+}
+
+<h1>Div</h1>
+<form asp-action="Div" method="post">
+    <table>
+        <tr>
+            <th>Exter X:</th>
+            <td>
+                <input type="number"  asp-for="x"/>
+            </td>
+        </tr>
+        <tr>
+            <th>Exter Y:</th>
+            <td>
+                <input type="number" asp-for="y" />
+            </td>
+
+        </tr>
+        <tr>
+            <td>
+                <input type="submit" name="submit" value="get Res" />
+            </td>
+            <td>
+                @TempData["res"]
+            </td>
+        </tr>
+
+    </table>
+</form>
